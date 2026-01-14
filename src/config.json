@@ -16,7 +16,7 @@
   "hero": {
     "name": "Vevila",
     "bio": "A static blog template build with Astro and React.",
-    "description": "Clean, Cute, Fast.",
+    "description": "Clean, Cute, Fast",
     "socials": [
       {
         "name": "Github",
